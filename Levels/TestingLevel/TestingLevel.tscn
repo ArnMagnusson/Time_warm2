@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://71iarxo6amuj"]
+
+[ext_resource type="Script" uid="uid://0uqstb5l33su" path="res://Levels/TestingLevel/TestingLevel.cs" id="1_8witf"]
+[ext_resource type="PackedScene" uid="uid://bthplp81lvsbc" path="res://Entities/Player/Player.tscn" id="1_tkwun"]
+
+[node name="GameWorld" type="Node3D" unique_id=2137049806]
+script = ExtResource("1_8witf")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=844595464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9248047, -0.38623047, -0.9312744)
+use_collision = true
+size = Vector3(100, 0.228, 100)
+
+[node name="Node3D" parent="." unique_id=59440550 instance=ExtResource("1_tkwun")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5960015, 1.0676627, -0.24934816)
